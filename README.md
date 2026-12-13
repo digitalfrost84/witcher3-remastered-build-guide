@@ -1,12 +1,32 @@
-# The Witcher 3 Remastered: Schools, Builds and Gear
+<div align="center">
 
-*A field guide to patch 5.0*
+<img src="images/icon.svg" alt="The Witcher 3 Remastered Build Guide" width="76" height="76">
 
-As of October 9, 2026 · patch 5.0 (Remastered) and 5.01
+# The Witcher 3 Remastered: Schools, Builds & Gear
+
+**A field guide to Patch 5.0 / 5.01 — skill trees, all six witcher schools, phased builds, gear paths, and the maths behind every choice.**
+
+[![Patch](https://img.shields.io/badge/Game%20Patch-5.0%20%2F%205.01%20Remastered-b45309)](#where-to-start)
+[![Chapters](https://img.shields.io/badge/Chapters-22-1f2937)](#contents)
+[![Schools](https://img.shields.io/badge/Witcher%20Schools-6%20%2B%20All--Sets-374151)](#part-ii-the-builds)
+
+[School Map](#the-six-schools-at-a-glance) · [Where to Start](#where-to-start) · [Part I: Systems](#part-i-how-geralt-gets-stronger) · [Part II: Builds](#part-ii-the-builds) · [Part III: Gear](#part-iii-gear-through-the-playthrough) · [Part IV: Reference](#part-iv-reference)
+
+*As of October 9, 2026 · Patch 5.0 (Remastered) and 5.01.*
+
+</div>
+
+---
+
+## The Six Schools at a Glance
 
 Patch 5.0 rebuilt how Geralt grows: four skill trees with prerequisites and three ranks per skill, School Techniques for all six witcher schools, and new skills that tie Signs, swords and poison together. This book explains how the new system works, builds the strongest version of each school from White Orchard to Toussaint, gives a plan for wearing every set before you choose one, and tracks the gear worth chasing along the way, with the maths behind each choice and links to the sources.
 
-![The six witcher schools placed by what deals the damage (swords or Signs) and how much you prepare before a fight](images/school-map.png)
+<p align="center">
+  <img src="images/school-map.png" alt="The six witcher schools placed by what deals the damage (swords or Signs) and how much you prepare before a fight" width="840">
+</p>
+
+---
 
 ## Where to start
 
